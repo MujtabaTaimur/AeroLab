@@ -55,7 +55,7 @@ npm test
 | `src/ui` | Interface |
 | `tests` | Engine tests |
 | `samples` | Example route and simulated rides |
-| `docs` | [Design notes](docs/DESIGN.md), [test protocol](docs/TEST_PROTOCOL.md), [report outline](docs/REPORT_OUTLINE.md) |
+
 
 ## Limitations
 
@@ -67,4 +67,4 @@ npm test
 
 ## Acknowledgements
 
-I used AI to help build this project.
+- Used Claude to identify what calculations, formulae and factors are required for this project. 
