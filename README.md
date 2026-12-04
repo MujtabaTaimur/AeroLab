@@ -67,4 +67,5 @@ npm test
 
 ## Acknowledgements
 
-- Used Claude to identify what calculations, formulae and factors are required for this project. 
+- Used Claude to identify what calculations, formulae and factors are required for this project.
+- Project Development and Code is written by Mujtaba Taimur (author). 
